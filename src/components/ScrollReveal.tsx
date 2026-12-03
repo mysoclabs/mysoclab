@@ -5,17 +5,8 @@ export const ScrollReveal = () => {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    // A small delay ensures the DOM has fully rendered after page navigation
-    const timer = setTimeout(() => {
-      const elements = document.querySelectorAll("section, footer, .reveal-on-scroll");
-
-      const observerOptions = {
-        root: null, // Viewport
-        rootMargin: "0px 0px -100px 0px", // Trigger slightly before entering the full viewport
-        threshold: 0.02, // Trigger as soon as 2% of the element is visible
-      };
-
-      const observer = new IntersectionObserver((entries) => {
+    const observer = new IntersectionObserver(
+      (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add("is-visible");
@@ -23,19 +14,26 @@ export const ScrollReveal = () => {
             observer.unobserve(entry.target);
           }
         });
-      }, observerOptions);
+      },
+      {
+        root: null, // Viewport
+        // Reveal just before content scrolls in, so the user never scrolls into blank space
+        rootMargin: "0px 0px 15% 0px",
+        threshold: 0,
+      },
+    );
 
-      elements.forEach((el) => {
-        // Observe elements
-        observer.observe(el);
-      });
-
-      return () => {
-        observer.disconnect();
-      };
+    // A small delay ensures the DOM has fully rendered after page navigation
+    const timer = setTimeout(() => {
+      document
+        .querySelectorAll("section, footer, .reveal-on-scroll")
+        .forEach((el) => observer.observe(el));
     }, 150);
 
-    return () => clearTimeout(timer);
+    return () => {
+      clearTimeout(timer);
+      observer.disconnect();
+    };
   }, [pathname]);
 
   return null;

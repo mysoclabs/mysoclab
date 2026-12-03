@@ -46,7 +46,8 @@ export const SecuritySolutions = () => {
           observer.disconnect();
         }
       },
-      { threshold: 0.12, rootMargin: "0px 0px -8% 0px" },
+      // Start just before the section scrolls in, so it never shows blank panels mid-scroll.
+      { threshold: 0, rootMargin: "0px 0px 10% 0px" },
     );
 
     observer.observe(node);
