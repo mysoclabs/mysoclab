@@ -137,7 +137,7 @@ export default function CareersPage() {
           }}
         />
 
-        <div className="container mx-auto px-6 relative z-10 text-center max-w-4xl space-y-6">
+        <div className="site-container relative z-10 text-center max-w-4xl space-y-6">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -172,7 +172,7 @@ export default function CareersPage() {
 
       {/* 4. BENEFITS & CULTURE */}
       <section className="py-24 bg-white/[0.012] border-y border-white/10">
-        <div className="container mx-auto px-6 max-w-6xl">
+        <div className="site-container max-w-6xl">
           <div className="text-center mb-16 max-w-3xl mx-auto">
             <span className="section-eyebrow is-centered justify-center mb-4">
               Company Perks

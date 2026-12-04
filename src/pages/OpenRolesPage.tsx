@@ -23,7 +23,7 @@ export default function OpenRolesPage() {
           }}
         />
 
-        <div className="container mx-auto px-6 relative z-10 max-w-2xl text-center">
+        <div className="site-container relative z-10 max-w-2xl text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}

@@ -85,7 +85,7 @@ const SocAiTool = () => {
       {/* ================= HERO / INTRO ================= */}
       <section
         ref={heroRef}
-        className="relative min-h-[90vh] flex items-center overflow-hidden pt-20"
+        className="relative min-h-screen flex items-center overflow-hidden pt-20 pb-24"
       >
         {/* Background */}
         <div className="absolute inset-0 bg-[#120101]" />
@@ -100,7 +100,7 @@ const SocAiTool = () => {
           }}
         />
 
-        <div className="container mx-auto px-6 relative z-10">
+        <div className="site-container relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
 
             {/* LEFT CONTENT */}
@@ -116,7 +116,7 @@ const SocAiTool = () => {
                 </span>
               </div>
 
-              <h1 className="text-5xl md:text-6xl font-bold leading-tight mb-6">
+              <h1 className="text-5xl lg:text-[3.25rem] font-bold leading-tight mb-6">
                 Endpoint Detection <br />
                 <span className="text-red-500">and Response Tool</span>
               </h1>
@@ -164,7 +164,7 @@ const SocAiTool = () => {
 
       {/* ================= SECTION 1: KEY FEATURES ================= */}
       <section className="py-24 bg-[#121212] border-y border-red-950/20 relative">
-        <div className="container mx-auto px-6">
+        <div className="site-container">
           <div className="text-center mb-20 max-w-2xl mx-auto space-y-4">
             <span className="text-xs font-mono font-bold uppercase tracking-widest text-red-500">
               Capabilities
@@ -200,7 +200,7 @@ const SocAiTool = () => {
 
       {/* ================= SECTION 2: WHY CHOOSE RED EAGLE EDR ================= */}
       <section className="py-24 bg-[#121212] relative overflow-hidden">
-        <div className="container mx-auto px-6 max-w-5xl relative z-10">
+        <div className="site-container max-w-5xl relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
 
             {/* Left side content */}
@@ -244,7 +244,7 @@ const SocAiTool = () => {
 
       {/* ================= SECTION 3: SECURITY CAPABILITIES ================= */}
       <section className="py-24 bg-[#121212] border-t border-red-950/20 relative">
-        <div className="container mx-auto px-6">
+        <div className="site-container">
           <div className="text-center mb-20 max-w-2xl mx-auto space-y-4">
             <span className="text-xs font-mono font-bold uppercase tracking-widest text-red-500">
               Operational Defense

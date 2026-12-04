@@ -8,7 +8,7 @@ export const RedNavigation = () => {
   return (
     <nav className="fixed top-0 left-0 w-full z-50">
       <div className="bg-black/70 backdrop-blur-xl border-b-2 border-red-500/35">
-        <div className="container mx-auto px-6 h-16 flex items-center justify-between">
+        <div className="site-container h-16 flex items-center justify-between">
 
           {/* LEFT BRAND */}
           <Link to="/" className="flex items-center gap-1">
