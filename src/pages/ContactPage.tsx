@@ -1,6 +1,6 @@
 import { type FormEvent, useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { ArrowRight, Loader2 } from "lucide-react";
+import { ArrowRight, Loader2, MapPin } from "lucide-react";
 
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
@@ -44,6 +44,18 @@ const selectClass = (hasError: boolean) =>
 const labelClass = "text-[13.5px] font-medium text-white/70";
 const errorClass = "mt-2 text-[12.5px] leading-snug text-[#F87171]";
 const optionalMark = <span className="text-[12.5px] font-normal text-white/35">(optional)</span>;
+
+/* Official office address, one line per row for consistent spacing. */
+const officeAddressLines = [
+  "Office No. 4, 5th Floor,",
+  "Plot No. 38, MIG II, GV Elite,",
+  "Kukatpally Housing Board Colony,",
+  "KPHB Phase 9, Kukatpally,",
+  "Hyderabad, Telangana – 500085.",
+];
+
+/* Official MySocLabs Google Maps listing. */
+const officeMapsUrl = "https://share.google/UBNCsnuoJrWRB1V9t";
 
 const ContactPage = () => {
   const navigate = useNavigate();
@@ -591,6 +603,33 @@ const ContactPage = () => {
                   For enquiries about monitoring, testing, incident response or advisory
                   work, use the same address and your message will reach the right team.
                 </p>
+
+                <div className="mt-9">
+                  <div className="flex items-center gap-2.5">
+                    <MapPin className="h-4 w-4 shrink-0 text-[#EC1822]" aria-hidden="true" />
+                    <p className="font-mono text-[11.5px] uppercase tracking-[0.16em] text-[#B8B8B8]">
+                      Our Office
+                    </p>
+                  </div>
+                  <a
+                    href={officeMapsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Open the MySocLabs office address in Google Maps"
+                    className="group mt-4 block max-w-sm text-[14.5px] leading-[1.75] text-[#B8B8B8] underline-offset-[5px] transition-colors hover:text-[#F5F5F5] focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-[#EC1822] focus-visible:ring-offset-4 focus-visible:ring-offset-[#111215] sm:text-[15px]"
+                  >
+                    <address className="not-italic">
+                      {officeAddressLines.map((line) => (
+                        <span key={line} className="block">
+                          {line}
+                        </span>
+                      ))}
+                    </address>
+                    <span className="mt-2 inline-block font-mono text-[10.5px] uppercase tracking-[0.14em] text-white/45 transition-colors group-hover:text-[#FF5A62]">
+                      Open in Google Maps
+                    </span>
+                  </a>
+                </div>
               </div>
             </div>
           </div>
