@@ -116,7 +116,7 @@ const SocAiTool = () => {
                 </span>
               </div>
 
-              <h1 className="text-5xl lg:text-[3.25rem] font-bold leading-tight mb-6">
+              <h1 className="page-heading-motion text-5xl lg:text-[3.25rem] font-bold leading-tight mb-6">
                 Endpoint Detection <br />
                 <span className="text-red-500">and Response Tool</span>
               </h1>
@@ -149,7 +149,7 @@ const SocAiTool = () => {
               initial={{ opacity: 0, scale: 0.9 }}
               animate={isHeroInView ? { opacity: 1, scale: 1 } : {}}
               transition={{ duration: 1 }}
-              className="relative flex justify-center"
+              className="red-eagle-hero-art relative flex justify-center"
             >
               <img
                 src={redEagleLogo}
@@ -165,19 +165,20 @@ const SocAiTool = () => {
       {/* ================= SECTION 1: KEY FEATURES ================= */}
       <section className="py-24 bg-[#121212] border-y border-red-950/20 relative">
         <div className="site-container">
-          <div className="text-center mb-20 max-w-2xl mx-auto space-y-4">
+          <div data-scroll-motion className="text-center mb-20 max-w-2xl mx-auto space-y-4">
             <span className="text-xs font-mono font-bold uppercase tracking-widest text-red-500">
               Capabilities
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight">
               Key Features
             </h2>
-            <div className="w-12 h-1 bg-red-600 mx-auto rounded-full" />
+            <div className="section-rule-motion w-12 h-1 bg-red-600 mx-auto rounded-full" />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
             {keyFeatures.map((feat, index) => (
               <div
+                data-scroll-motion
                 key={index}
                 className="relative bg-gradient-to-br from-[#523232] via-[#301e1e] to-[#1e1212] border-t-2 border-t-red-400/60 border-l border-l-red-500/30 border-r border-r-black/40 border-b border-b-black/50 hover:border-red-500/45 hover:from-[#5e3e3e] hover:via-[#3d2727] hover:to-[#241616] rounded-2xl p-8 hover:-translate-y-1.5 transition-all duration-500 min-h-[180px] flex flex-col justify-center group overflow-hidden"
               >
@@ -204,14 +205,14 @@ const SocAiTool = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
 
             {/* Left side content */}
-            <div className="lg:col-span-5 space-y-6">
+            <div data-scroll-motion className="lg:col-span-5 space-y-6">
               <span className="text-xs font-mono font-bold uppercase tracking-widest text-red-500">
                 Platform Philosophy
               </span>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight leading-tight">
                 Why Choose Red Eagle EDR
               </h2>
-              <div className="w-12 h-1 bg-red-600 rounded-full" />
+              <div className="section-rule-motion w-12 h-1 bg-red-600 rounded-full" />
               <p className="text-gray-400 leading-relaxed text-sm font-light">
                 Red Eagle EDR is designed to help security teams detect, investigate, and respond to threats efficiently. By combining endpoint monitoring, real-time detection, AI-driven behavioral analysis, and forensic insights, the platform helps organizations strengthen their security posture against modern cyber threats.
               </p>
@@ -221,6 +222,7 @@ const SocAiTool = () => {
             <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
               {highlights.map((item, index) => (
                 <div
+                  data-scroll-motion
                   key={index}
                   className="relative bg-gradient-to-br from-[#523232] via-[#301e1e] to-[#1e1212] border-t border-t-red-400/50 border-l border-l-red-500/25 border-r border-r-black/30 border-b border-b-black/40 hover:border-red-500/35 hover:from-[#5e3e3e] hover:via-[#3d2727] hover:to-[#241616] rounded-xl p-5 transition-all duration-300 group overflow-hidden"
                 >
@@ -245,19 +247,20 @@ const SocAiTool = () => {
       {/* ================= SECTION 3: SECURITY CAPABILITIES ================= */}
       <section className="py-24 bg-[#121212] border-t border-red-950/20 relative">
         <div className="site-container">
-          <div className="text-center mb-20 max-w-2xl mx-auto space-y-4">
+          <div data-scroll-motion className="text-center mb-20 max-w-2xl mx-auto space-y-4">
             <span className="text-xs font-mono font-bold uppercase tracking-widest text-red-500">
               Operational Defense
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white leading-tight">
               Security Capabilities
             </h2>
-            <div className="w-12 h-1 bg-red-600 mx-auto rounded-full" />
+            <div className="section-rule-motion w-12 h-1 bg-red-600 mx-auto rounded-full" />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
             {capabilities.map((cap, index) => (
               <div
+                data-scroll-motion
                 key={index}
                 className="relative bg-gradient-to-br from-[#523232] via-[#301e1e] to-[#1e1212] border-t-2 border-t-red-400/60 border-l border-l-red-500/30 border-r border-r-black/40 border-b border-b-black/50 hover:border-red-500/45 hover:from-[#5e3e3e] hover:via-[#3d2727] hover:to-[#241616] rounded-2xl p-8 hover:-translate-y-1.5 transition-all duration-500 min-h-[180px] flex flex-col justify-center group overflow-hidden"
               >

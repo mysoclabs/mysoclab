@@ -113,7 +113,7 @@ export const WhyChooseCarousel = () => {
   };
 
   const arrowClass =
-    "inline-flex h-14 w-14 items-center justify-center rounded-md border border-red-500 bg-red-500 text-white transition-colors duration-200 hover:bg-red-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-500 disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-red-500 disabled:hover:bg-red-600";
+    "why-arrow inline-flex h-14 w-14 items-center justify-center rounded-md border border-red-500 bg-red-500 text-white transition-colors duration-200 hover:bg-red-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-500 disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-red-500 disabled:hover:bg-red-600";
 
   return (
     <section
@@ -122,7 +122,7 @@ export const WhyChooseCarousel = () => {
     >
       <div className="site-container site-section">
         <div className="flex flex-col gap-8">
-          <div>
+          <div data-scroll-motion>
             <span className="site-eyebrow">Why us</span>
             <h2 className="site-h2 mt-5 text-balance text-white">
               Why Choose MySocLabs
@@ -162,9 +162,10 @@ export const WhyChooseCarousel = () => {
                   <article
                     key={feature.title}
                     data-slide
+                    data-scroll-motion
                     className="why-slide flex flex-col rounded-xl border border-white/10 bg-[#111215] p-7 transition-colors duration-200 hover:bg-white/[0.03] sm:p-8"
                   >
-                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[8px] border border-white/[0.15] bg-black/20">
+                    <span className="why-icon flex h-11 w-11 shrink-0 items-center justify-center rounded-[8px] border border-white/[0.15] bg-black/20">
                       <Icon
                         className="h-5 w-5 text-white/85"
                         strokeWidth={1.75}

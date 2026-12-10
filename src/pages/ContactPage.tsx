@@ -177,12 +177,12 @@ const ContactPage = () => {
             <div className="grid gap-10 py-14 md:py-20 lg:grid-cols-12 lg:items-end lg:gap-16">
               <div className="lg:col-span-7">
                 <span className="site-eyebrow">Contact</span>
-                <h1 className="site-h1 mt-6 max-w-[15ch] text-balance text-[clamp(2.55rem,4.8vw,4.15rem)]">
+                <h1 className="page-heading-motion site-h1 mt-6 max-w-[15ch] text-balance text-[clamp(2.55rem,4.8vw,4.15rem)]">
                   Let&apos;s Secure Your Digital Future.
                 </h1>
               </div>
 
-              <div className="lg:col-span-5 lg:pb-1">
+              <div data-scroll-motion className="lg:col-span-5 lg:pb-1">
                 <div className="border-t border-white/[0.18] pt-5">
                   <p className="text-[16.5px] leading-[1.75] text-[#B8B8B8]">
                     Ready to secure your digital future? Contact us today for a
@@ -461,7 +461,7 @@ const ContactPage = () => {
             </div>
 
             {/* Contact information */}
-            <aside className="lg:col-span-5 lg:pl-10 lg:pt-8 xl:pl-14 xl:pt-9">
+            <aside data-scroll-motion className="lg:col-span-5 lg:pl-10 lg:pt-8 xl:pl-14 xl:pt-9">
               <div className="border-b border-white/[0.18] pb-5">
                 <h2 className="text-[16.5px] font-semibold tracking-[-0.01em] text-white">
                   Contact information
@@ -574,7 +574,7 @@ const ContactPage = () => {
                 </div>
               </div>
 
-              <div className="lg:col-span-5 lg:pl-14 lg:pt-1 xl:pl-20">
+              <div data-scroll-motion className="lg:col-span-5 lg:pl-14 lg:pt-1 xl:pl-20">
                 <div className="flex items-center gap-3.5">
                   <span className="h-px w-9 shrink-0 bg-[#EC1822]" aria-hidden="true" />
                   <p className="font-mono text-[11.5px] uppercase tracking-[0.16em] text-[#B8B8B8]">

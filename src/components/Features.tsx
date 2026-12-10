@@ -9,7 +9,7 @@ import { categories, servicesByCategory } from "@/components/site/content";
  */
 export const Features = () => {
   return (
-    <section className="border-b border-white/10 bg-[#111215] shadow-[inset_0_1px_0_rgba(255,255,255,0.06)]">
+    <section className="practice-section border-b border-white/10 bg-[#111215] shadow-[inset_0_1px_0_rgba(255,255,255,0.06)]">
       <div className="site-container site-section">
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
@@ -29,8 +29,8 @@ export const Features = () => {
             const services = servicesByCategory[category.key];
 
             return (
-              <article key={category.key} className="group flex flex-col">
-                <div className="relative aspect-[4/3] overflow-hidden bg-[#0B0C0F]">
+              <article key={category.key} className="practice-card group flex flex-col">
+                <div className="practice-photo relative aspect-[4/3] overflow-hidden bg-[#0B0C0F]">
                   <img
                     src={category.image}
                     alt=""
