@@ -147,7 +147,7 @@ export default function CareersPage() {
             <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand/10 border border-brand/25 text-xs font-semibold text-brand-bright uppercase tracking-widest">
               MySocLabs Careers
             </span>
-            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.1]">
+            <h1 className="page-heading-motion text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.1]">
               Work at the Heart of <br />
               <span className="bg-gradient-to-r from-brand-soft via-brand-bright to-brand bg-clip-text text-transparent">
                 Digital Defense
@@ -191,6 +191,7 @@ export default function CareersPage() {
               return (
                 <div 
                   key={index}
+                  data-scroll-motion
                   className={`flex flex-col md:flex-row gap-8 md:gap-16 items-center ${isEven ? "" : "md:flex-row-reverse"}`}
                 >
                   {/* Image container */}

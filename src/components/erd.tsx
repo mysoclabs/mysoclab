@@ -61,17 +61,13 @@ export const ERD = () => {
 
           {/* Red Eagle logo card */}
           <div className="flex w-full items-center justify-center pt-6 lg:ml-4">
-            <div className="relative flex items-center justify-center rounded-md border border-red-500/20 bg-[#0C0E14] p-6 transition-colors duration-200">
+            <div className="red-eagle-motion relative flex items-center justify-center rounded-md border border-red-500/20 bg-[#0C0E14] p-6 transition-colors duration-200">
               <img
                 src={redEagleLogo}
                 alt="Red Eagle"
                 loading="lazy"
                 decoding="async"
-                className="h-64 w-64 object-contain logo-float"
-                style={{
-                  animation: "float 6s ease-in-out infinite",
-                  WebkitAnimation: "float 6s ease-in-out infinite",
-                }}
+                className="relative h-64 w-64 object-contain"
               />
             </div>
           </div>

@@ -42,7 +42,7 @@ export const About = () => {
         <div className="site-container relative w-full">
           <div className="mx-auto max-w-3xl py-20 text-center md:py-24">
             <span className="site-eyebrow text-[#C8C8C8]">About MySocLabs</span>
-            <h1 className="site-h1 mx-auto mt-6 max-w-[18ch] text-balance">
+            <h1 className="page-heading-motion site-h1 mx-auto mt-6 max-w-[18ch] text-balance">
               Global Leader in <span className="text-[#EC1822]">Cybersecurity</span>
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-[17px] font-normal leading-[1.7] text-[#E6E6E6] sm:text-[18px]">
@@ -73,7 +73,7 @@ export const About = () => {
       <section className="border-b border-white/10 bg-[#08090B]">
         <div className="site-container site-section">
           <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
-            <div className="lg:col-span-5">
+            <div data-scroll-motion className="lg:col-span-5">
               <span className="site-eyebrow text-[#C8C8C8]">About MySocLabs</span>
               <h2 className="mt-6 text-[15px] font-semibold uppercase tracking-[0.14em] text-[#C8C8C8]">
                 Who We Are
@@ -117,7 +117,7 @@ export const About = () => {
                 <p className="site-label text-[#C8C8C8]">What sets us apart</p>
                 <div className="mt-4 grid gap-x-10 gap-y-5 sm:grid-cols-2">
                   {capabilities.map((item) => (
-                    <div key={item} className="flex items-start gap-3 border-t border-white/10 pt-4">
+                    <div data-scroll-motion key={item} className="flex items-start gap-3 border-t border-white/10 pt-4">
                       <span
                         className="mt-[9px] h-1 w-1 shrink-0 bg-[#EC1822]"
                         aria-hidden="true"
@@ -138,7 +138,7 @@ export const About = () => {
       <section className="border-b border-white/10 bg-[#111215]">
         <div className="site-container site-section">
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-16">
-            <div className="lg:col-span-5">
+            <div data-scroll-motion className="lg:col-span-5">
               <span className="site-eyebrow text-[#C8C8C8]">Our Mission</span>
               <h2 className="site-h2 mt-5 max-w-[20ch] text-balance text-[#F5F5F5]">
                 Making Digital Security Stronger, Smarter, and More Accessible.
@@ -196,7 +196,7 @@ export const About = () => {
               </div>
             </div>
 
-            <div className="order-1 lg:order-2 lg:col-span-5 lg:text-right">
+            <div data-scroll-motion className="order-1 lg:order-2 lg:col-span-5 lg:text-right">
               <span className="site-eyebrow text-[#C8C8C8]">Our Vision</span>
               <h2 className="site-h2 mt-5 max-w-[18ch] text-balance text-[#F5F5F5] lg:ml-auto">
                 Building a More Secure Digital Future.
@@ -216,7 +216,7 @@ export const About = () => {
                 Powered by Modern Security Technologies.
               </h2>
             </div>
-            <div className="lg:col-span-5">
+            <div data-scroll-motion className="lg:col-span-5">
               <p className="text-[16.5px] font-normal leading-[1.7] text-[#E6E6E6] lg:pb-1">
                 We leverage modern cybersecurity technologies and methodologies to
                 strengthen digital defenses.
@@ -226,7 +226,7 @@ export const About = () => {
 
           <ul className="mt-12 grid gap-x-12 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
             {technologies.map((technology) => (
-              <li key={technology.name} className="flex items-start gap-3.5">
+              <li data-scroll-motion key={technology.name} className="flex items-start gap-3.5">
                 <span
                   className="mt-[9px] h-1.5 w-1.5 shrink-0 bg-[#EC1822]"
                   aria-hidden="true"
@@ -269,7 +269,7 @@ export const About = () => {
               </p>
             </div>
 
-            <div className="lg:col-span-4 lg:justify-self-end">
+            <div data-scroll-motion className="lg:col-span-4 lg:justify-self-end">
               <Link
                 to="/contact"
                 className="group inline-flex h-12 w-full items-center justify-center gap-2 bg-[#EC1822] px-7 text-[13.5px] font-semibold text-white transition-colors hover:bg-[#C9141C] sm:w-auto"

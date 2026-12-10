@@ -38,7 +38,7 @@ export default function OpenRolesPage() {
                 <span className="text-xs uppercase text-brand-bright tracking-widest font-bold">
                   Active Opportunities
                 </span>
-                <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight text-foreground leading-tight">
+                <h1 className="page-heading-motion text-3xl md:text-4xl font-extrabold tracking-tight text-foreground leading-tight">
                   Currently, no roles are available
                 </h1>
                 <p className="text-muted-foreground max-w-md mx-auto text-base leading-relaxed">

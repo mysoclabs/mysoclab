@@ -181,7 +181,7 @@ export default function Services() {
       <div className="mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12">
         {/* ---------- Page introduction ---------- */}
         <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)] lg:items-end lg:gap-16">
-          <h1 className="max-w-[920px] text-[clamp(2.5rem,4.6vw,4.5rem)] font-bold leading-[1.03] tracking-[-0.035em] text-white">
+          <h1 className="page-heading-motion max-w-[920px] text-[clamp(2.5rem,4.6vw,4.5rem)] font-bold leading-[1.03] tracking-[-0.035em] text-white">
             Security services
             <br />
             across three practices.
@@ -319,6 +319,8 @@ export default function Services() {
           >
             <div className="relative h-[240px] w-full overflow-hidden bg-[#111] sm:h-[320px] lg:h-[360px] xl:h-[400px]">
               <img
+                key={currentImage}
+                data-service-image
                 src={currentImage}
                 alt={currentService.title}
                 decoding="async"
@@ -330,7 +332,7 @@ export default function Services() {
               />
             </div>
 
-            <div className="flex min-h-[300px] flex-col p-6 sm:p-8 lg:p-10">
+            <div key={currentService.title} className="service-detail-motion flex min-h-[300px] flex-col p-6 sm:p-8 lg:p-10">
               <h2 className="text-[clamp(1.75rem,2.2vw,2.35rem)] font-bold leading-[1.15] tracking-[-0.025em] text-white">
                 {currentService.title}
               </h2>

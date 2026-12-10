@@ -28,7 +28,7 @@ const ContactSuccess = () => {
             <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-2xl border border-brand/25 bg-brand/10">
               <CheckCircle className="h-10 w-10 text-brand-bright" />
             </div>
-            <h1 className="text-3xl font-bold tracking-tight">Message Sent Successfully 🎉</h1>
+            <h1 className="page-heading-motion text-3xl font-bold tracking-tight">Message Sent Successfully 🎉</h1>
             <p className="text-muted-foreground">
               Thank you for contacting us. We’ll get back to you shortly.
             </p>

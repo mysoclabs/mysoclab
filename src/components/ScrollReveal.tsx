@@ -26,7 +26,7 @@ export const ScrollReveal = () => {
     // A small delay ensures the DOM has fully rendered after page navigation
     const timer = setTimeout(() => {
       document
-        .querySelectorAll("section, footer, .reveal-on-scroll")
+        .querySelectorAll("section, footer, .reveal-on-scroll, [data-scroll-motion]")
         .forEach((el) => observer.observe(el));
     }, 150);
 

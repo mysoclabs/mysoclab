@@ -13,11 +13,12 @@ export const Hero = () => {
           src={heroImage}
           alt=""
           aria-hidden="true"
-          className="h-full w-full object-cover object-center [filter:grayscale(1)_brightness(0.82)_contrast(1.06)]"
+          className="hero-photo-motion h-full w-full object-cover object-center [filter:grayscale(1)_brightness(0.82)_contrast(1.06)]"
           loading="eager"
           fetchPriority="high"
           decoding="async"
         />
+        <div className="hero-light-sweep" aria-hidden="true" />
         {/* Readability scrims */}
         <div className="absolute inset-0 bg-[#08090B]/75 lg:bg-[#08090B]/55" />
         <div className="absolute inset-0 bg-gradient-to-b from-[#08090B]/85 via-[#08090B]/70 to-[#08090B]/85 lg:bg-gradient-to-r lg:from-[#08090B] lg:via-[#08090B]/80 lg:to-[#08090B]/20" />
@@ -28,7 +29,7 @@ export const Hero = () => {
         <div className="max-w-2xl py-20 md:py-28 lg:py-32">
           <h1 className="hero-enter hero-enter-1 text-[clamp(2.35rem,6.4vw,4.15rem)] font-bold leading-[1.02] tracking-[-0.035em] text-white">
             <span className="block">Next-Gen</span>
-            <span className="block text-brand-bright">Cybersecurity</span>
+            <span className="hero-title-accent block text-brand-bright">Cybersecurity</span>
             <span className="block">Solutions</span>
           </h1>
 

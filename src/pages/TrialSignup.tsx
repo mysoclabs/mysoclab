@@ -79,7 +79,7 @@ const TrialSignup = () => {
         >
           {/* Header */}
           <div className="text-center mb-10">
-            <h1 className="text-4xl md:text-5xl font-bold mb-3">
+            <h1 className="page-heading-motion text-4xl md:text-5xl font-bold mb-3">
               Start Your <span className="text-red-500">Free Trial</span>
             </h1>
             <p className="text-gray-400">

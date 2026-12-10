@@ -699,44 +699,8 @@ section#home {
   }
 }
 
-/* ==========================================================================
-   Comprehensive security solutions
-   Viewport-triggered entrance: the left column slides in from the left, then
-   the three practice panels follow in sequence. Runs once per page load.
-   ========================================================================== */
 section.solutions-section {
   opacity: 1;
-  transform: none;
-}
-
-.solutions-reveal {
-  opacity: 0;
-  transition:
-    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-  transition-delay: var(--reveal-delay, 0s);
-}
-
-.solutions-reveal-left {
-  transform: translate3d(-30px, 0, 0);
-}
-
-.solutions-reveal-panel {
-  transform: translate3d(20px, 0, 0);
-}
-
-.solutions-reveal.is-in {
-  opacity: 1;
-  transform: translate3d(0, 0, 0);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .solutions-reveal,
-  .solutions-reveal.is-in {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -839,3 +803,267 @@ section.solutions-section {
 }
 
 
+
+/* Homepage animation preview */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-photo-motion {
+    animation: hero-photo-settle 1.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .hero-light-sweep {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(108deg, transparent 34%, #ec18224d 50%, transparent 66%);
+    animation: hero-light-pass 1.8s ease-out both;
+  }
+
+  .hero-title-accent {
+    width: fit-content;
+    background: linear-gradient(105deg, #f02630 25%, #ff999d 49%, #f02630 65%);
+    background-size: 250% 100%;
+    background-clip: text;
+    color: transparent;
+    animation: hero-accent-pass 1.35s 0.2s ease-out both;
+  }
+
+  .practice-section.is-visible .practice-card {
+    animation: practice-card-enter 600ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .practice-section.is-visible .practice-card:nth-child(2) {
+    animation-delay: 90ms;
+  }
+
+  .practice-section.is-visible .practice-card:nth-child(3) {
+    animation-delay: 180ms;
+  }
+
+  .practice-card:focus-within {
+    animation: none !important;
+  }
+
+  .practice-photo::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 2px;
+    background: #ec1822;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 300ms ease-out;
+  }
+
+  .practice-card:is(:hover, :focus-within) .practice-photo::after {
+    transform: scaleX(1);
+  }
+
+  .red-eagle-motion::before {
+    content: "";
+    position: absolute;
+    inset: 8%;
+    background: radial-gradient(ellipse, #ec18223d, transparent 65%);
+    opacity: 0.45;
+  }
+
+  .is-visible .red-eagle-motion::before {
+    animation: eagle-halo 3.6s ease-in-out 1;
+  }
+
+  .red-eagle-motion img {
+    transition: transform 450ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .red-eagle-motion:hover img {
+    transform: translateY(-6px) scale(1.035);
+  }
+}
+
+@keyframes hero-photo-settle {
+  from { transform: scale(1.075); }
+  to { transform: scale(1); }
+}
+
+@keyframes hero-light-pass {
+  0% { opacity: 0; transform: translateX(-65%); }
+  35% { opacity: 1; }
+  100% { opacity: 0; transform: translateX(65%); }
+}
+
+@keyframes hero-accent-pass {
+  from { background-position: 100% 0; }
+  to { background-position: 0 0; }
+}
+
+@keyframes practice-card-enter {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes eagle-halo {
+  0%, 100% { opacity: 0.45; transform: scale(0.94); }
+  50% { opacity: 1; transform: scale(1.08); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .is-visible .motion-raise {
+    animation: practice-card-enter 600ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .is-visible .motion-raise:focus-within {
+    animation: none;
+  }
+
+  .motion-cta {
+    transition: translate 200ms ease-out, box-shadow 200ms ease-out, background-color 200ms ease-out;
+  }
+
+  .motion-cta:is(:hover, :focus-visible) {
+    translate: 0 -2px;
+    box-shadow: 0 8px 24px #ec182244;
+  }
+
+
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .page-heading-motion,
+  [data-scroll-motion].is-visible:not(:focus-within) {
+    animation: practice-card-enter 570ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+
+  .page-heading-motion { animation-delay: 70ms; }
+
+  [data-scroll-motion].is-visible:nth-child(3n + 2) { animation-delay: 70ms; }
+  [data-scroll-motion].is-visible:nth-child(3n) { animation-delay: 140ms; }
+
+  .service-detail-motion:not(:focus-within) {
+    animation: practice-card-enter 350ms ease-out backwards;
+  }
+
+  [data-service-image] {
+    animation: service-image-settle 450ms ease-out backwards;
+  }
+}
+
+@keyframes service-image-settle {
+  from { opacity: 0.55; scale: 1.035; }
+  to { opacity: 1; scale: 1; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .red-eagle-hero-art::before {
+    content: "";
+    position: absolute;
+    inset: 8%;
+    background: radial-gradient(ellipse, #ec182240, transparent 68%);
+    animation: eagle-halo 2.1s ease-out;
+    pointer-events: none;
+  }
+
+  [data-scroll-motion].is-visible .section-rule-motion {
+    transform-origin: left;
+    animation: section-rule-draw 500ms 100ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+}
+
+@keyframes section-rule-draw {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #solutions .capabilities-intro.is-visible {
+    animation: practice-card-enter 650ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+
+  #solutions .capability-card {
+    transition: translate 240ms ease-out, background-color 240ms ease-out, box-shadow 240ms ease-out;
+  }
+
+  #solutions .capability-card.is-visible {
+    animation: capability-card-enter 680ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+
+  #solutions .capability-card:hover {
+    translate: 0 -4px;
+    background-color: #171317;
+    box-shadow: 0 12px 28px #ec18221f;
+  }
+
+  @media (min-width: 1024px) {
+    #solutions .capability-card.is-visible:nth-child(2) { animation-delay: 100ms; }
+    #solutions .capability-card.is-visible:nth-child(3) { animation-delay: 200ms; }
+  }
+}
+
+@keyframes capability-card-enter {
+  from { opacity: 0; transform: translateX(18px) scale(0.98); }
+  to { opacity: 1; transform: translateX(0) scale(1); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #why-choose .why-track {
+    padding-block: 8px 20px;
+  }
+
+  #why-choose .why-slide {
+    transition: translate 260ms cubic-bezier(0.22, 1, 0.36, 1),
+      background-color 260ms ease-out, border-color 260ms ease-out, box-shadow 260ms ease-out;
+  }
+
+  @media (hover: hover) {
+    #why-choose .why-slide:hover {
+      translate: 0 -6px;
+      background-color: #191a1c;
+      border-color: #ffffff40;
+      box-shadow: 0 12px 22px #0009, inset 0 1px #ffffff24;
+    }
+  }
+
+  #why-choose .why-slide.is-visible {
+    animation: why-card-enter 500ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+
+  #why-choose .why-icon {
+    transition: translate 220ms ease-out, border-color 220ms ease-out, background-color 220ms ease-out;
+  }
+
+  #why-choose .why-slide:hover .why-icon {
+    translate: 0 -2px;
+    border-color: #ffffff38;
+    background-color: #ffffff0d;
+  }
+
+  #why-choose .why-arrow svg {
+    transition: translate 180ms ease-out;
+  }
+
+  #why-choose .why-arrow:first-child:enabled:is(:hover, :focus-visible) svg {
+    translate: -3px 0;
+  }
+
+  #why-choose .why-arrow:last-child:enabled:is(:hover, :focus-visible) svg {
+    translate: 3px 0;
+  }
+}
+
+@keyframes why-card-enter {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (hover: hover) {
+  #home-careers .careers-card-shell:hover .careers-card {
+    box-shadow: 0 0 14px #ffffff26, 0 0 32px #ffffff14;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #home-careers .careers-card {
+    transition: transform 260ms ease-out, box-shadow 260ms ease-out;
+  }
+
+  #home-careers .careers-card-shell:hover .careers-card {
+    transform: translateY(-5px);
+  }
+}
