@@ -11,7 +11,7 @@ export const RedNavigation = () => {
         <div className="site-container h-16 flex items-center justify-between">
 
           {/* LEFT BRAND */}
-          <Link to="/" className="flex items-center gap-1">
+          <Link to="/" className="flex items-center">
             <span className="text-xl font-bold text-red-500">
               MySoc
             </span>
@@ -71,7 +71,7 @@ export const RedNavigation = () => {
         className={`fixed top-0 right-0 bottom-0 w-[280px] max-w-[85vw] bg-slate-950/98 backdrop-blur-lg border-l border-red-500/20 z-50 p-6 flex flex-col shadow-[0_0_50px_rgba(0,0,0,0.8)] transition-all duration-300 ease-in-out md:hidden ${isOpen ? 'translate-x-0 opacity-100 visible pointer-events-auto' : 'translate-x-full opacity-0 invisible pointer-events-none'}`}
       >
         <div className="flex justify-between items-center mb-8">
-          <Link to="/" className="flex items-center gap-1" onClick={() => setIsOpen(false)}>
+          <Link to="/" className="flex items-center" onClick={() => setIsOpen(false)}>
             <span className="text-xl font-bold text-red-500">MySoc</span>
             <span className="text-xl font-bold text-white">Labs</span>
           </Link>
